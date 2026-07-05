@@ -1,0 +1,4 @@
+# build output + machine-specific exports (PrimarySwapConfig Export)
+PrimarySwap.exe
+out/*
+!out/.gitkeep
